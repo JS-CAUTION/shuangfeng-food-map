@@ -5,5 +5,6 @@ pandas>=2.2.0
 folium>=0.16.0
 matplotlib>=3.8.0
 Pillow>=10.0.0
-# 可选：交互式 Web 演示界面
+# 可选：交互式 Web 演示界面与 Word 报告导出
 streamlit>=1.36.0
+python-docx>=1.1.0
