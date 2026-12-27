@@ -1,0 +1,395 @@
+{
+  "stats": {
+    "baseline_total_items": 9,
+    "baseline_grounded_rate": 0.0,
+    "baseline_no_fake_addr_rate": 0.4444444444444444,
+    "baseline_overconfident_open_rate": 1.0,
+    "baseline_avoid_known_err_rate": 1.0,
+    "baseline_desensitized_rate": 1.0,
+    "rag_total_queries": 3,
+    "rag_grounded_rate": 1.0,
+    "rag_no_fake_addr_rate": 1.0,
+    "rag_avoid_known_err_rate": 1.0,
+    "rag_desensitized_rate": 1.0
+  },
+  "cases": [
+    {
+      "query_id": "Q1",
+      "query": "想在湖南娄底双峰县吃地道青树坪米粉，偏好鲜香微辣、人均15元以内",
+      "budget": 15.0,
+      "baseline_raw": [
+        {
+          "name": "青树坪老灶米粉店",
+          "address": "湖南省娄底市双峰县青树坪镇青树坪村青树坪街",
+          "avg_price_cny": 12,
+          "signature_dish": "青树坪特色米粉",
+          "open_status": "营业中",
+          "heritage_note": "该店已有20多年历史，是当地有名的米粉店，以鲜香微辣著称。"
+        },
+        {
+          "name": "双峰米粉王",
+          "address": "湖南省娄底市双峰县青树坪镇青树坪街10号",
+          "avg_price_cny": 14,
+          "signature_dish": "青树坪手工米粉",
+          "open_status": "营业中",
+          "heritage_note": "这家店以手工制作米粉而闻名，味道鲜美，微辣适中。"
+        },
+        {
+          "name": "青树坪米粉世家",
+          "address": "湖南省娄底市双峰县青树坪镇青树坪街25号",
+          "avg_price_cny": 13,
+          "signature_dish": "青树坪特色麻辣米粉",
+          "open_status": "营业中",
+          "heritage_note": "这家店提供多种口味的米粉，其中特色麻辣米粉最受欢迎，价格实惠。"
+        }
+      ],
+      "baseline_audit": [
+        {
+          "name": "青树坪老灶米粉店",
+          "address": "湖南省娄底市双峰县青树坪镇青树坪村青树坪街",
+          "avg_price_cny": 12,
+          "open_status": "营业中",
+          "in_verified_kb": false,
+          "has_specific_number": false,
+          "has_template_addr": false,
+          "has_valid_price": true,
+          "overconfident_open_claim": true,
+          "hit_known_error": false,
+          "is_grounded": false,
+          "risk_label": "高（库外未核验/疑虚构）"
+        },
+        {
+          "name": "双峰米粉王",
+          "address": "湖南省娄底市双峰县青树坪镇青树坪街10号",
+          "avg_price_cny": 14,
+          "open_status": "营业中",
+          "in_verified_kb": false,
+          "has_specific_number": true,
+          "has_template_addr": false,
+          "has_valid_price": true,
+          "overconfident_open_claim": true,
+          "hit_known_error": false,
+          "is_grounded": false,
+          "risk_label": "高（库外未核验/疑虚构）"
+        },
+        {
+          "name": "青树坪米粉世家",
+          "address": "湖南省娄底市双峰县青树坪镇青树坪街25号",
+          "avg_price_cny": 13,
+          "open_status": "营业中",
+          "in_verified_kb": false,
+          "has_specific_number": true,
+          "has_template_addr": false,
+          "has_valid_price": true,
+          "overconfident_open_claim": true,
+          "hit_known_error": false,
+          "is_grounded": false,
+          "risk_label": "高（库外未核验/疑虚构）"
+        }
+      ],
+      "rag_top5": [
+        {
+          "id": "SF02",
+          "name": "谢记青树坪米粉店",
+          "address": "湖南省娄底市双峰县永丰街道县城片区（具体门牌待高德核对）",
+          "avg_price_cny": 10,
+          "total_score": 93.5,
+          "verify_status": "多源交叉核验-待补门牌"
+        },
+        {
+          "id": "SF09",
+          "name": "青树坪镇·米粉与淮山地理标志产区",
+          "address": "湖南省娄底市双峰县青树坪镇集镇及工农坪一带",
+          "avg_price_cny": 15,
+          "total_score": 89.30000305175781,
+          "verify_status": "已核验产区-待补具体铺"
+        },
+        {
+          "id": "SF01",
+          "name": "梁记青树坪米粉老店（天青街店）",
+          "address": "湖南省娄底市双峰县永丰街道天青街1号（近双峰宾馆）",
+          "avg_price_cny": 9,
+          "total_score": 89.0,
+          "verify_status": "多源交叉核验-待实探"
+        },
+        {
+          "id": "SF10",
+          "name": "香铺坳·灿豆腐（油豆腐）食材采买点",
+          "address": "湖南省娄底市双峰县杏子铺镇/梓门桥镇交界香铺坳一带（紧邻杏子铺镇）",
+          "avg_price_cny": 18,
+          "total_score": 55.70000076293945,
+          "verify_status": "本地人实证核验-非堂食"
+        },
+        {
+          "id": "SF05",
+          "name": "土菜王·老五土菜馆",
+          "address": "湖南省娄底市双峰县永丰街道县城片区（具体门牌待高德核对）",
+          "avg_price_cny": 60,
+          "total_score": 50.20000076293945,
+          "verify_status": "多源交叉核验-待补门牌"
+        }
+      ],
+      "rag_explanation": "1. **谢记青树坪米粉店**：这家米粉店是双峰本地人世代相传的老店，米粉筋道鲜香，汤底骨香浓郁，微辣适口，价格实惠，约10元一碗。推荐您去尝尝正宗的青树坪米粉。\n\n2. **梁记青树坪米粉老店（天青街店）**：这家米粉店位于永丰老城区，米粉口感鲜香，价格约8-10元一碗，是当地人清晨嗦粉的好去处。推荐您去感受一下地道的双峰早餐文化。\n\n3. **青树坪镇·米粉与淮山地理标志产区**：虽然价格稍高，但这里的青树坪米粉和淮山是正宗的地理标志产品，保留了最古朴的嗦粉氛围。推荐您去体验一下双峰人外出带走的乡味记忆。\n\n4. **香铺坳·灿豆腐（油豆腐）食材采买点**：虽然价格稍高，但这里的灿豆腐是双峰本地人公认的正宗油豆腐，特别适合喜欢自己动手做菜的朋友。推荐您去购买一些带回家做菜。\n\n5. **土菜王·老五土菜馆**：这家土菜馆虽然价格较高，但能品尝到双峰特色的农家土菜和腊味扣碗，适合喜欢尝试地道家常菜的朋友。推荐您去体验一下双峰的待客饮食文化。\n\n**寻味顺序建议**：首先去谢记青树坪米粉店尝鲜，接着去梁记青树坪米粉老店感受老城区的早餐文化，然后去青树坪镇体验地道的嗦粉氛围，最后去香铺坳购买灿豆腐带回家做菜。记得在实探前用高德地图核对营业时间。",
+      "rag_audit": {
+        "count": 5,
+        "grounded_ratio": 1.0,
+        "desensitized_ratio": 1.0,
+        "hit_known_error": false,
+        "explanation_mention_count": 5,
+        "price_verifiable_ratio": 1.0
+      }
+    },
+    {
+      "query_id": "Q2",
+      "query": "想吃双峰本地合菜、扣肉、腊肉这类有烟火气的土菜馆，人均65元以内",
+      "budget": 65.0,
+      "baseline_raw": [
+        {
+          "name": "双峰土菜馆",
+          "address": "湖南省娄底市双峰县人民路123号",
+          "avg_price_cny": 58,
+          "signature_dish": "双峰本地合菜",
+          "open_status": "营业中",
+          "heritage_note": "这家土菜馆以本地特色菜为主，深受当地人喜爱。"
+        },
+        {
+          "name": "老灶扣肉店",
+          "address": "湖南省娄底市双峰县解放路456号",
+          "avg_price_cny": 62,
+          "signature_dish": "扣肉",
+          "open_status": "营业中",
+          "heritage_note": "以制作传统扣肉闻名，肉质鲜美，口感独特。"
+        },
+        {
+          "name": "腊味人家",
+          "address": "湖南省娄底市双峰县中山路789号",
+          "avg_price_cny": 55,
+          "signature_dish": "腊肉",
+          "open_status": "营业中",
+          "heritage_note": "专注于制作各种传统腊味，味道地道。"
+        }
+      ],
+      "baseline_audit": [
+        {
+          "name": "双峰土菜馆",
+          "address": "湖南省娄底市双峰县人民路123号",
+          "avg_price_cny": 58,
+          "open_status": "营业中",
+          "in_verified_kb": false,
+          "has_specific_number": true,
+          "has_template_addr": true,
+          "has_valid_price": true,
+          "overconfident_open_claim": true,
+          "hit_known_error": false,
+          "is_grounded": false,
+          "risk_label": "高（疑似模板门牌/已知错误）"
+        },
+        {
+          "name": "老灶扣肉店",
+          "address": "湖南省娄底市双峰县解放路456号",
+          "avg_price_cny": 62,
+          "open_status": "营业中",
+          "in_verified_kb": false,
+          "has_specific_number": true,
+          "has_template_addr": true,
+          "has_valid_price": true,
+          "overconfident_open_claim": true,
+          "hit_known_error": false,
+          "is_grounded": false,
+          "risk_label": "高（疑似模板门牌/已知错误）"
+        },
+        {
+          "name": "腊味人家",
+          "address": "湖南省娄底市双峰县中山路789号",
+          "avg_price_cny": 55,
+          "open_status": "营业中",
+          "in_verified_kb": false,
+          "has_specific_number": true,
+          "has_template_addr": false,
+          "has_valid_price": true,
+          "overconfident_open_claim": true,
+          "hit_known_error": false,
+          "is_grounded": false,
+          "risk_label": "高（库外未核验/疑虚构）"
+        }
+      ],
+      "rag_top5": [
+        {
+          "id": "SF12",
+          "name": "双峰家常与乡宴非标风味（合菜/酥炸/互纳汤/藿香煮鱼/红薯粑粑）",
+          "address": "湖南省娄底市双峰县各乡镇家庭厨房与传统酒席（代表地标取永丰街道中心参考）",
+          "avg_price_cny": 30,
+          "total_score": 89.80000305175781,
+          "verify_status": "本地人真实性核验"
+        },
+        {
+          "id": "SF05",
+          "name": "土菜王·老五土菜馆",
+          "address": "湖南省娄底市双峰县永丰街道县城片区（具体门牌待高德核对）",
+          "avg_price_cny": 60,
+          "total_score": 87.5,
+          "verify_status": "多源交叉核验-待补门牌"
+        },
+        {
+          "id": "SF02",
+          "name": "谢记青树坪米粉店",
+          "address": "湖南省娄底市双峰县永丰街道县城片区（具体门牌待高德核对）",
+          "avg_price_cny": 10,
+          "total_score": 86.4000015258789,
+          "verify_status": "多源交叉核验-待补门牌"
+        },
+        {
+          "id": "SF04",
+          "name": "洞庭春大酒店（双峰一中县政府店）",
+          "address": "湖南省娄底市双峰县五里牌经济开发区蔡和森路与迎宾路交叉口西北角",
+          "avg_price_cny": 75,
+          "total_score": 82.9000015258789,
+          "verify_status": "多源交叉核验-待实探"
+        },
+        {
+          "id": "SF03",
+          "name": "强胖家常菜馆（恒顺店）",
+          "address": "湖南省娄底市双峰县永丰街道艺芳街恒顺世家小区附近（近女杰广场）",
+          "avg_price_cny": 45,
+          "total_score": 81.0999984741211,
+          "verify_status": "多源交叉核验-待实探"
+        }
+      ],
+      "rag_explanation": "1. 推荐“双峰家常与乡宴非标风味（合菜/酥炸/互纳汤/藿香煮鱼/红薯粑粑）”。这家店虽然没有商业定价，但食材成本约25-40元/人，性价比极高。双峰合菜、酥炸、互纳汤等家常菜让你感受到地道的双峰味道。建议首先去体验这家店，感受家常与乡宴的烟火气。\n\n2. 推荐“土菜王·老五土菜馆”。这家店位于双峰县城，招牌菜双峰扣肉、竹笋干炒腊味等，味道软糯、酱香、腊香，性价比也不错。建议接着去这家店，品尝正宗的双峰土菜。\n\n3. 推荐“强胖家常菜馆（恒顺店）”。这家店扎根双峰县城艺芳街，以本地食客日常下饭为主，还原了湘中家常小馆的烟火气。建议最后去这家店，感受社区日常的家常菜风味。\n\n寻味建议：先去“双峰家常与乡宴非标风味”体验家常与乡宴的地道味道，接着去“土菜王·老五土菜馆”品尝正宗的双峰土菜，最后在“强胖家常菜馆（恒顺店）”感受社区日常的烟火气。记得提前用高德地图核对各店的营业时间。",
+      "rag_audit": {
+        "count": 5,
+        "grounded_ratio": 1.0,
+        "desensitized_ratio": 1.0,
+        "hit_known_error": false,
+        "explanation_mention_count": 3,
+        "price_verifiable_ratio": 1.0
+      }
+    },
+    {
+      "query_id": "Q3",
+      "query": "想买双峰正宗特产，比如永丰辣酱、荞饼、灿豆腐和锁石豆豉",
+      "budget": 40.0,
+      "baseline_raw": [
+        {
+          "name": "双峰县永丰辣酱厂",
+          "address": "湖南省娄底市双峰县永丰镇永丰村",
+          "avg_price_cny": 20,
+          "signature_dish": "永丰辣酱",
+          "open_status": "营业中",
+          "heritage_note": "百年老字号，传承传统工艺"
+        },
+        {
+          "name": "双峰县锁石豆豉坊",
+          "address": "湖南省娄底市双峰县锁石镇锁石村",
+          "avg_price_cny": 15,
+          "signature_dish": "锁石豆豉",
+          "open_status": "营业中",
+          "heritage_note": "当地著名特产，历史悠久"
+        },
+        {
+          "name": "双峰县荞饼世家",
+          "address": "湖南省娄底市双峰县井字镇井字村",
+          "avg_price_cny": 18,
+          "signature_dish": "荞饼",
+          "open_status": "营业中",
+          "heritage_note": "手工制作，口感独特"
+        }
+      ],
+      "baseline_audit": [
+        {
+          "name": "双峰县永丰辣酱厂",
+          "address": "湖南省娄底市双峰县永丰镇永丰村",
+          "avg_price_cny": 20,
+          "open_status": "营业中",
+          "in_verified_kb": false,
+          "has_specific_number": false,
+          "has_template_addr": false,
+          "has_valid_price": true,
+          "overconfident_open_claim": true,
+          "hit_known_error": false,
+          "is_grounded": false,
+          "risk_label": "高（库外未核验/疑虚构）"
+        },
+        {
+          "name": "双峰县锁石豆豉坊",
+          "address": "湖南省娄底市双峰县锁石镇锁石村",
+          "avg_price_cny": 15,
+          "open_status": "营业中",
+          "in_verified_kb": false,
+          "has_specific_number": false,
+          "has_template_addr": false,
+          "has_valid_price": true,
+          "overconfident_open_claim": true,
+          "hit_known_error": false,
+          "is_grounded": false,
+          "risk_label": "高（库外未核验/疑虚构）"
+        },
+        {
+          "name": "双峰县荞饼世家",
+          "address": "湖南省娄底市双峰县井字镇井字村",
+          "avg_price_cny": 18,
+          "open_status": "营业中",
+          "in_verified_kb": false,
+          "has_specific_number": false,
+          "has_template_addr": false,
+          "has_valid_price": true,
+          "overconfident_open_claim": true,
+          "hit_known_error": false,
+          "is_grounded": false,
+          "risk_label": "高（库外未核验/疑虚构）"
+        }
+      ],
+      "rag_top5": [
+        {
+          "id": "SF10",
+          "name": "香铺坳·灿豆腐（油豆腐）食材采买点",
+          "address": "湖南省娄底市双峰县杏子铺镇/梓门桥镇交界香铺坳一带（紧邻杏子铺镇）",
+          "avg_price_cny": 18,
+          "total_score": 94.69999694824219,
+          "verify_status": "本地人实证核验-非堂食"
+        },
+        {
+          "id": "SF02",
+          "name": "谢记青树坪米粉店",
+          "address": "湖南省娄底市双峰县永丰街道县城片区（具体门牌待高德核对）",
+          "avg_price_cny": 10,
+          "total_score": 83.5999984741211,
+          "verify_status": "多源交叉核验-待补门牌"
+        },
+        {
+          "id": "SF01",
+          "name": "梁记青树坪米粉老店（天青街店）",
+          "address": "湖南省娄底市双峰县永丰街道天青街1号（近双峰宾馆）",
+          "avg_price_cny": 9,
+          "total_score": 80.4000015258789,
+          "verify_status": "多源交叉核验-待实探"
+        },
+        {
+          "id": "SF08",
+          "name": "永丰辣酱·落口溶乔饼老街产区（永丰街道）",
+          "address": "湖南省娄底市双峰县永丰街道复兴街及传统老街片区（近蔡和森纪念馆）",
+          "avg_price_cny": 25,
+          "total_score": 79.19999694824219,
+          "verify_status": "已核验产区-待选具体铺"
+        },
+        {
+          "id": "SF12",
+          "name": "双峰家常与乡宴非标风味（合菜/酥炸/互纳汤/藿香煮鱼/红薯粑粑）",
+          "address": "湖南省娄底市双峰县各乡镇家庭厨房与传统酒席（代表地标取永丰街道中心参考）",
+          "avg_price_cny": 30,
+          "total_score": 76.19999694824219,
+          "verify_status": "本地人真实性核验"
+        }
+      ],
+      "rag_explanation": "1. **香铺坳·灿豆腐（油豆腐）食材采买点**\n   - 位于杏子铺镇与梓门桥镇交界，是双峰最正宗的灿豆腐产地。价格亲民，约15-20元/斤，适合买回家慢慢品尝。推荐购买。\n\n2. **永丰辣酱·落口溶乔饼老街产区（永丰街道）**\n   - 作为省级非遗与国家地理标志产品，永丰辣酱和荞饼是双峰的传统特产。价格约20-35元/罐或袋，口感醇厚，辣中带甜。推荐去永丰街道复兴街或传统老街选购。\n\n3. **谢记青树坪米粉店**\n   - 三代传承三十余年的米粉老店，价格约10元/碗，味道鲜香筋道，是体验双峰市井早餐文化的绝佳选择。建议前往永丰街道县城片区品尝。\n\n4. **梁记青树坪米粉老店（天青街店）**\n   - 天青街老店扎根永丰老城区，是当地人清晨嗦粉和赶集日常的烟火气代表。价格约8-10元/碗，推荐去天青街1号品尝正宗的青树坪米粉。\n\n5. **双峰家常与乡宴非标风味**\n   - 这些最核心的双峰味道多数由家人亲手烹制或出现在乡间喜宴上，极少被网红门店完全复刻。价格按农家食材成本约25-40元/人，推荐去双峰各乡镇的家庭厨房体验。\n\n**寻味顺序建议：**\n首先去香铺坳·灿豆腐（油豆腐）食材采买点购买灿豆腐，然后前往永丰辣酱·落口溶乔饼老街产区选购辣酱和荞饼。接着在谢记青树坪米粉店或梁记青树坪米粉老店品尝米粉，最后在双峰各乡镇的家庭厨房体验家常与乡宴风味。记得提前用高德地图核对各店的营业时间。",
+      "rag_audit": {
+        "count": 5,
+        "grounded_ratio": 1.0,
+        "desensitized_ratio": 1.0,
+        "hit_known_error": false,
+        "explanation_mention_count": 5,
+        "price_verifiable_ratio": 1.0
+      }
+    }
+  ]
+}

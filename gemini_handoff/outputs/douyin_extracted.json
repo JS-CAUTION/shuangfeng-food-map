@@ -1,0 +1,247 @@
+[
+  {
+    "name": "双峰合菜（待补代表店）",
+    "category": "正餐",
+    "signature_dishes": [
+      "双峰合菜"
+    ],
+    "address": "",
+    "avg_price_cny": null,
+    "taste_tags": [
+      "咸香",
+      "爽口",
+      "猪油香"
+    ],
+    "taste_description": "干笋、黄花菜、红薯粉丝、木耳、豆芽合炒，猪油提香，咸香爽口，食材丰富鲜亮。",
+    "local_heritage_note": "双峰宴席经典头菜，寓意家和万事兴，乡宴与土菜馆上桌率极高。",
+    "is_chain_or_viral": false,
+    "confidence_note": "菜名、食材、口味与宴席背景均直接来自截图 103827 及正文；未出现具体门店名、详细地址与人均价格，需人工核验并补充代表店。"
+  },
+  {
+    "name": "酥炸（酥杂/酥扎）（待补代表店）",
+    "category": "糕点",
+    "signature_dishes": [
+      "酥炸",
+      "酥杂",
+      "酥扎"
+    ],
+    "address": "",
+    "avg_price_cny": null,
+    "taste_tags": [
+      "外酥内糯",
+      "咸甜",
+      "油炸"
+    ],
+    "taste_description": "肉末搭乔饼、花生、红枣、鸡蛋糯米糊，柴火油炸至金黄，外酥内糯，咸甜交融。",
+    "local_heritage_note": "双峰传统宴席特色点心菜，老话称“落地不沾灰”，酒席上老少皆宜。",
+    "is_chain_or_viral": false,
+    "confidence_note": "菜名（含别名酥杂/酥扎）、配料、柴火油炸吃法及俗语均直接来自截图 103833 及正文；未出现具体门店名、详细地址与人均价格，需人工核验。"
+  },
+  {
+    "name": "双峰扣肉（待补代表店）",
+    "category": "正餐",
+    "signature_dishes": [
+      "双峰扣肉",
+      "酱香扣肉"
+    ],
+    "address": "",
+    "avg_price_cny": null,
+    "taste_tags": [
+      "软糯",
+      "酱香",
+      "咸香",
+      "辣香"
+    ],
+    "taste_description": "五花肉炸出虎皮，搭永丰辣酱入碗久蒸，肉皮软糯油润，酱香醇厚、肥而不腻。",
+    "local_heritage_note": "双峰传统宴席招牌扣碗大菜，乡宴待客、逢年过节的体面硬菜。",
+    "is_chain_or_viral": false,
+    "confidence_note": "菜名、做法（配永丰辣酱蒸制）、口感与宴席背景均直接来自截图 103849 及正文；未出现具体门店名、详细地址与人均价格，需人工核验。"
+  },
+  {
+    "name": "炒红薯粑粑（待补代表店）",
+    "category": "正餐",
+    "signature_dishes": [
+      "炒红薯粑粑"
+    ],
+    "address": "",
+    "avg_price_cny": null,
+    "taste_tags": [
+      "软糯",
+      "筋道",
+      "香辣"
+    ],
+    "taste_description": "红薯粉调成粑粑切块，配蒜苗辣椒大火爆炒，软糯筋道带薯香，香辣下饭。",
+    "local_heritage_note": "双峰民间家常风味，农户四时劳作馈赠，农家与土菜馆皆为常见。",
+    "is_chain_or_viral": false,
+    "confidence_note": "菜名、原料、做法与口感均直接来自截图 103857 及正文；未出现具体门店名、详细地址与人均价格，需人工核验。"
+  },
+  {
+    "name": "藿香煮鱼（待补代表店）",
+    "category": "正餐",
+    "signature_dishes": [
+      "藿香煮鱼",
+      "山野藿香煮鱼"
+    ],
+    "address": "",
+    "avg_price_cny": null,
+    "taste_tags": [
+      "鲜香",
+      "清香",
+      "鲜爽"
+    ],
+    "taste_description": "鲜活河鱼先煎后久煮，出锅前撒新鲜藿香，鱼汤奶白鲜香，清香解腥、鲜爽开胃。",
+    "local_heritage_note": "双峰乡间河鲜风味，民间与农庄热门乡土锅子菜。",
+    "is_chain_or_viral": false,
+    "confidence_note": "菜名、烹饪流程与口感均直接来自截图 103902 及正文；未出现具体门店名、详细地址与人均价格，需人工核验。"
+  },
+  {
+    "name": "灿豆腐（待补代表店）",
+    "category": "特产",
+    "signature_dishes": [
+      "灿豆腐",
+      "香铺坳油豆腐"
+    ],
+    "address": "",
+    "avg_price_cny": null,
+    "taste_tags": [
+      "豆香",
+      "弹韧",
+      "吸味"
+    ],
+    "taste_description": "恒温炸制，内里呈丝网、弹性十足，久煮不烂易吸汤汁，烧肉、塞肉、火锅皆宜。",
+    "local_heritage_note": "双峰地标豆制品特产，产地标注为杏子铺镇、梓门桥镇香铺坳，取测水河清水与优质黄豆制作。",
+    "is_chain_or_viral": false,
+    "confidence_note": "品名、乡镇产地（杏子铺镇、梓门桥镇香铺坳）、工艺与吃法均直接来自截图 103906 及正文（正文称“香铺坳油豆腐”）；未出现具体门店名、门牌地址与价格，需人工核验。"
+  },
+  {
+    "name": "双峰腊肉（待补代表店）",
+    "category": "正餐",
+    "signature_dishes": [
+      "双峰腊肉",
+      "柴火腊肉"
+    ],
+    "address": "",
+    "avg_price_cny": null,
+    "taste_tags": [
+      "腊香",
+      "烟熏",
+      "咸香"
+    ],
+    "taste_description": "本地土猪肉腌制风干、松柏柴火慢熏，色泽红褐腊香醇厚，可配蒜苗、小笋爆炒。",
+    "local_heritage_note": "双峰农家柴火熏制腊肉，年节宴席与农家餐桌经典腊味。",
+    "is_chain_or_viral": false,
+    "confidence_note": "品名、熏制工艺、搭配吃法与风土背景均直接来自截图 103928 及正文；未出现具体门店名、详细地址与价格，需人工核验。"
+  },
+  {
+    "name": "青树坪米粉（待补代表店）",
+    "category": "粉面",
+    "signature_dishes": [
+      "青树坪米粉"
+    ],
+    "address": "",
+    "avg_price_cny": null,
+    "taste_tags": [
+      "筋道",
+      "鲜香",
+      "香辣",
+      "油润"
+    ],
+    "taste_description": "本地中籼米制干粉久煮不糊，筒骨红汤配香辣肉片码子，鲜香辣醇、油润不呛。",
+    "local_heritage_note": "双峰·青树坪地标美食、金字招牌小吃，是双峰人早餐与赶集的心头好。",
+    "is_chain_or_viral": false,
+    "confidence_note": "品名、产地标注（双峰·青树坪）、原料、汤底码子与口感均直接来自截图 103932 及正文；未出现具体门店名、详细地址与人均价格，需人工核验。"
+  },
+  {
+    "name": "荞饼（待补代表店）",
+    "category": "糕点",
+    "signature_dishes": [
+      "荞饼",
+      "乔饼",
+      "落口溶乔饼"
+    ],
+    "address": "",
+    "avg_price_cny": null,
+    "taste_tags": [
+      "清甜",
+      "橘香",
+      "软润"
+    ],
+    "taste_description": "本地杂柑漂浸蒸煮、糖制上糖衣，橘香清甜入口消融，可直食或作互纳汤、酥杂原料。",
+    "local_heritage_note": "双峰·永丰镇百年传统蜜饯点心，送礼待客佳品。",
+    "is_chain_or_viral": false,
+    "confidence_note": "品名（标题作“荞饼”，卡片正文与 notes.md 作“乔饼”）、产地标注（双峰·永丰镇）、工艺与吃法均直接来自截图 103940 及正文；未出现具体门店名、详细地址与价格，需人工核验。"
+  },
+  {
+    "name": "锁石豆豉（待补代表店）",
+    "category": "特产",
+    "signature_dishes": [
+      "锁石豆豉",
+      "锁石古法豆豉"
+    ],
+    "address": "",
+    "avg_price_cny": null,
+    "taste_tags": [
+      "酱香",
+      "咸香",
+      "豆香"
+    ],
+    "taste_description": "本地山豆自然制曲，拌辣椒紫苏入坛发酵，酱香醇厚咸香回味，炒肉蒸菜下饭皆宜。",
+    "local_heritage_note": "双峰·锁石镇传承久远的发酵豆香特产，农家常备坛子风味。",
+    "is_chain_or_viral": false,
+    "confidence_note": "品名、产地标注（双峰·锁石镇）、发酵原料与吃法均直接来自截图 103949 及正文；未出现具体门店名、详细地址与价格，需人工核验。"
+  },
+  {
+    "name": "永丰辣酱（待补代表店）",
+    "category": "特产",
+    "signature_dishes": [
+      "永丰辣酱"
+    ],
+    "address": "",
+    "avg_price_cny": null,
+    "taste_tags": [
+      "辣中带甜",
+      "酱香",
+      "醇厚"
+    ],
+    "taste_description": "灯笼辣椒搭小麦糯米伏天日晒发酵，色泽红亮，辣中带甜酱香醇厚，佐餐炒菜皆宜。",
+    "local_heritage_note": "双峰·永丰镇地理标志、省级非遗特产，双峰菜品的灵魂底味。",
+    "is_chain_or_viral": false,
+    "confidence_note": "品名、产地标注（双峰·永丰镇）、地理标志与省级非遗属性、原料工艺均直接来自截图 103954 及正文；未出现具体门店名、详细地址与价格，需人工核验。"
+  },
+  {
+    "name": "青树坪淮山（待补代表店）",
+    "category": "特产",
+    "signature_dishes": [
+      "青树坪淮山"
+    ],
+    "address": "",
+    "avg_price_cny": null,
+    "taste_tags": [
+      "软糯",
+      "粉香",
+      "清甜",
+      "润口"
+    ],
+    "taste_description": "质地软糯粉香，可清蒸、煲汤、红烧，久煮耙溶不烂，清甜润口兼具食养价值。",
+    "local_heritage_note": "双峰·青树坪地理标志名产，产自青树坪红黄沃土，宴席、农庄、家常皆受欢迎。",
+    "is_chain_or_viral": false,
+    "confidence_note": "品名、产地标注（双峰·青树坪）、地理标志属性、口感与吃法均直接来自截图 104003 及正文；未出现具体门店名、详细地址与价格，需人工核验。"
+  },
+  {
+    "name": "互纳汤（待补代表店）",
+    "category": "小吃",
+    "signature_dishes": [
+      "互纳汤"
+    ],
+    "address": "",
+    "avg_price_cny": null,
+    "taste_tags": [
+      "暖心",
+      "甜润"
+    ],
+    "taste_description": "双峰传统酒席甜汤，正文提及为“暖心互纳汤”，荞饼是其经典原料之一。",
+    "local_heritage_note": "与合菜、扣肉、腊肉、乔饼、酥炸共同构成双峰人记忆里的酒席味道。",
+    "is_chain_or_viral": false,
+    "confidence_note": "无独立图片卡片，仅来自 notes.md 正文第 14 行及截图 103940（荞饼）文案提及；具体配料做法、门店名、地址与价格均缺失，需人工核验补充。"
+  }
+]

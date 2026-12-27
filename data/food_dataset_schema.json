@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HometownFoodStore",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "category",
+    "signature_dishes",
+    "address",
+    "avg_price_cny",
+    "taste_tags",
+    "taste_description",
+    "local_heritage_note",
+    "verify_status"
+  ],
+  "properties": {
+    "id": { "type": "string", "description": "唯一编号，如 F001" },
+    "name": { "type": "string", "description": "门店或特色小吃代表店名称" },
+    "category": { "type": "string", "description": "品类，如早餐/粉面/夜宵/正餐/糕点/特产" },
+    "signature_dishes": { "type": "array", "items": { "type": "string" }, "description": "招牌菜/特产列表" },
+    "address": { "type": "string", "description": "人工核验后的详细地址（不含私人门牌隐私）" },
+    "district": { "type": "string", "description": "所在区县或片区" },
+    "latitude": { "type": ["number", "null"], "description": "纬度（地图标注用，GCJ-02 或 WGS-84 需统一注明）" },
+    "longitude": { "type": ["number", "null"], "description": "经度" },
+    "avg_price_cny": { "type": "number", "minimum": 0, "description": "人均消费（元）" },
+    "taste_tags": { "type": "array", "items": { "type": "string" }, "description": "口味标签，如麻辣/鲜甜/酸辣/清淡/熏腊/烟火气" },
+    "taste_description": { "type": "string", "description": "适合做向量嵌入的口味与体验描述" },
+    "opening_hours": { "type": "string", "description": "大致营业时间" },
+    "local_heritage_note": { "type": "string", "description": "本地风土背景、节令习惯、老店故事" },
+    "local_score_tag": { "type": "string", "enum": ["本地老店", "社区日常", "传统特产", "网红热门", "待确认"] },
+    "is_chain_or_viral": { "type": "boolean", "description": "是否属于纯网红营销或标准化连锁店" },
+    "data_source": { "type": "string", "description": "来源说明，如抖音图文/本地口碑/公开地图" },
+    "verify_status": { "type": "string", "enum": ["待核验", "已核验", "信息已过期-剔除", "疑似虚构-剔除"] },
+    "verify_source": { "type": "string", "description": "核验渠道，如高德地图/大众点评/实地到访" },
+    "verify_date": { "type": "string", "description": "核验日期 YYYY-MM-DD" },
+    "desensitized": { "type": "boolean", "description": "是否已完成脱敏（去除手机号、微信号、个人姓名等）" },
+    "notes": { "type": "string" }
+  }
+}

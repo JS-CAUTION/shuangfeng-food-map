@@ -1,0 +1,2 @@
+id,name,category,signature_dishes,address,district,latitude,longitude,avg_price_cny,taste_tags,taste_description,opening_hours,local_heritage_note,local_score_tag,is_chain_or_viral,data_source,verify_status,verify_source,verify_date,desensitized,notes
+F001,示例店名（核验后替换）,小吃/早餐,招牌菜A;招牌菜B,XX市XX区XX路XX号,XX区,0.000000,0.000000,15,咸香;微辣;碳水,简述口味特点、口感、辣度/甜度等,06:30-13:00,简述该美食在本地的风土人情、历史渊源或食用习惯,本地老店,否,抖音图文+人工补充,待核验,高德地图/大众点评/电话或实地,2026-12-24,是,请勿填写店主手机号等私人信息

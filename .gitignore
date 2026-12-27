@@ -1,0 +1,15 @@
+# 放抖音图文原图/截图的目录（已加入 .gitignore，避免误传公开仓库）
+douyin_materials/images/*
+!douyin_materials/images/.gitkeep
+
+# Python 虚拟环境与缓存
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 临时向量缓存与系统文件
+*.tmp
+.DS_Store
+Thumbs.db
+.env
